@@ -12,12 +12,6 @@ An essay and minimalist dark-mode GitHub Pages portal exploring the psychology, 
 - **The Rarity of Research Records:** Consolidating scattered, solitary intellectual inquiry into a verified milestone across 3–4 years without financial pay.
 - **A Call for Global Patronage:** Why institutions, governments, and funders across all nations and faiths should back record holders with grants to scale their selfless determination for humanity.
 
-## Live Page Setup
-
-1. Enable **GitHub Pages** in your repository settings (`Settings` → `Pages`).
-2. Select the `main` branch and `/ (root)` folder, then click **Save**.
-3. Your dark-mode page (`index.html`) will deploy automatically.
-
 ---
 
 ### Attribution & Verified Records
